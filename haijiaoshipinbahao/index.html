@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角视频_海角视频电脑版下载_海角视频免费观看</title>
+<meta name="description" content="海角视频是面向华语用户的短视频与影视解析平台，提供海角视频电脑版下载、海角视频免费观看指南、创作者攻略与热门片单推荐。">
+<meta name="keywords" content="海角视频,海角视频电脑版下载,海角视频免费观看,海角视频官网">
+<meta property="og:title" content="海角视频_海角视频电脑版下载_海角视频免费观看">
+<meta property="og:description" content="海角视频品牌官方网站：短视频与影视解析、电脑版下载、免费观看说明与创作者内容生态。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --main:#2f6df6;
+  --main-dark:#1d4ed8;
+  --main-soft:#e8f0ff;
+  --accent:#f97316;
+  --ink:#152039;
+  --ink-2:#40506e;
+  --ink-3:#7b8aa6;
+  --line:#e3e9f4;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(21,32,57,.08);
+  --shadow-hover:0 16px 40px rgba(47,109,246,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.9rem,.35vw + .82rem,1rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--main);color:#fff;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+h1{font-size:clamp(1.7rem,3.6vw + .4rem,2.8rem);}
+h2{font-size:clamp(1.3rem,1.8vw + .6rem,1.95rem);}
+h3{font-size:clamp(1.02rem,.7vw + .8rem,1.2rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--main);font-weight:700;margin-bottom:.5rem;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--ink);letter-spacing:.02em;}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--main),#7aa8ff);
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+  box-shadow:0 6px 16px rgba(47,109,246,.35);
+}
+nav.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;}
+nav.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-size:.92rem;transition:background .25s,color .25s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--main-soft);color:var(--main-dark);text-decoration:none;}
+nav.main-nav a.active{background:var(--main);color:#fff;}
+.burger{
+  display:none;width:42px;height:42px;border:1px solid var(--line);background:#fff;
+  border-radius:12px;cursor:pointer;align-items:center;justify-content:center;padding:0;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative;}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);}
+.burger span::before{top:-6px;}
+.burger span::after{top:6px;}
+
+@media (max-width:860px){
+  .burger{display:flex;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.15rem;}
+  nav.main-nav a{padding:.7rem .9rem;border-radius:12px;}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(47,109,246,.18),transparent 60%),
+    radial-gradient(700px 380px at 5% 110%,rgba(249,115,22,.12),transparent 60%),
+    linear-gradient(180deg,#ffffff,#f2f6ff);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:clamp(2.2rem,5vw,4.4rem) 0;}
+.hero h1{margin-bottom:.7rem;}
+.hero h1 em{font-style:normal;color:var(--main);}
+.hero .lead{font-size:clamp(.98rem,.5vw + .88rem,1.12rem);max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.35rem;border-radius:999px;
+  font-weight:600;font-size:.94rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 10px 24px rgba(47,109,246,.32);}
+.btn-primary:hover{background:var(--main-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--main);color:var(--main-dark);text-decoration:none;transform:translateY(-2px);}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem;
+  padding-top:1.4rem;border-top:1px dashed var(--line);
+}
+.stat-num{font-size:clamp(1.3rem,2vw + .5rem,1.8rem);font-weight:800;color:var(--main-dark);line-height:1.2;}
+.stat-label{font-size:.82rem;color:var(--ink-3);}
+
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;}
+  .hero-figure{order:-1;}
+}
+
+/* Cards & grids */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#cddcff;}
+.card h3{margin-bottom:.4rem;}
+.card p{margin-bottom:0;font-size:.94rem;}
+.icon-badge{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--main-soft);color:var(--main-dark);font-size:1.2rem;margin-bottom:.8rem;font-weight:800;
+}
+
+/* Feature list */
+.feature-list{display:grid;gap:1.1rem;}
+.feature{
+  display:grid;grid-template-columns:90px 1fr;gap:1.1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  transition:box-shadow .28s,transform .28s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateX(4px);}
+.feature .num{
+  font-size:1.6rem;font-weight:800;color:transparent;
+  background:linear-gradient(135deg,var(--main),#8fb4ff);
+  -webkit-background-clip:text;background-clip:text;line-height:1.1;
+}
+.feature h3{margin-bottom:.3rem;}
+.feature p{margin-bottom:0;font-size:.94rem;}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark);}
+.chip.active{background:var(--main);color:#fff;border-color:var(--main);}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:220px;}
+.search-box input{
+  flex:1;padding:.55rem .9rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.92rem;color:var(--ink);background:#fff;font-family:inherit;
+}
+.search-box input:focus{outline:none;border-color:var(--main);box-shadow:0 0 0 3px rgba(47,109,246,.15);}
+
+/* Video cards */
+.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.video-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .28s,box-shadow .28s;
+}
+.video-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.video-thumb{position:relative;background:#dfe8fb;}
+.video-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(21,32,57,.78);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.video-body{padding:1rem 1.05rem 1.15rem;}
+.video-body h3{font-size:1.02rem;margin-bottom:.35rem;}
+.video-meta{font-size:.82rem;color:var(--ink-3);margin-bottom:.7rem;}
+.card-actions{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.32rem .75rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  transition:all .22s;font-family:inherit;
+}
+.act-btn:hover{border-color:var(--main);color:var(--main-dark);}
+.act-btn.liked{background:#fff1e8;border-color:#f9c9ad;color:#c2410c;}
+.act-btn.saved{background:var(--main-soft);border-color:#bfd3ff;color:var(--main-dark);}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius);}
+
+@media (max-width:960px){.video-grid{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:620px){.video-grid{grid-template-columns:1fr;}}
+
+/* About / split */
+.split{display:grid;grid-template-columns:.95fr 1.05fr;gap:2rem;align-items:center;}
+.split .media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+@media (max-width:900px){.split{grid-template-columns:1fr;}}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f8faff;}
+.faq-q .sign{color:var(--main);font-size:1.25rem;transition:transform .25s;line-height:1;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.93rem;}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);}
+.timeline-item{position:relative;padding-bottom:1.5rem;}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.98rem;top:.4rem;width:12px;height:12px;border-radius:50%;
+  background:var(--main);box-shadow:0 0 0 4px var(--main-soft);
+}
+.timeline-item time{font-size:.82rem;color:var(--main-dark);font-weight:700;}
+.timeline-item h3{font-size:1rem;margin:.25rem 0 .3rem;}
+.timeline-item p{margin:0;font-size:.93rem;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--main),#1d4ed8);
+  color:#fff;border-radius:calc(var(--radius) + 8px);
+  padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:0 20px 50px rgba(29,78,216,.28);
+}
+.cta h2{color:#fff;}
+.cta p{color:rgba(255,255,255,.9);max-width:60ch;margin:0 auto 1.4rem;}
+.cta .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5);color:#fff;}
+.cta .btn-ghost:hover{background:#fff;color:var(--main-dark);}
+
+/* Footer */
+footer.site{background:#101a32;color:#b9c6de;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+footer.site a{color:#b9c6de;font-size:.9rem;}
+footer.site a:hover{color:#fff;}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.84rem;color:#8b9ab8;
+}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.grid-3,.grid-2{grid-template-columns:1fr;}.stats{grid-template-columns:1fr 1fr;}}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#152039;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:99;
+  box-shadow:0 12px 32px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,26,50,.55);display:none;z-index:100;
+  align-items:center;justify-content:center;padding:1.2rem;backdrop-filter:blur(3px);
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;}
+.modal .close{
+  float:right;border:none;background:var(--bg);border-radius:50%;width:32px;height:32px;
+  cursor:pointer;font-size:1rem;color:var(--ink-2);
+}
+.modal .close:hover{background:var(--main-soft);color:var(--main-dark);}
+.back-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 26px rgba(47,109,246,.4);opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);background:var(--main-dark);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">海</span>
+      <span>海角视频</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">平台概览</a></li>
+        <li><a href="#features">核心能力</a></li>
+        <li><a href="#playlist">热门片单</a></li>
+        <li><a href="#desktop">电脑版下载</a></li>
+        <li><a href="#dailylife">生活方式</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">海角视频 · 品牌官方网站</span>
+        <h1>海角视频，把<em>好内容</em>装进你的每一段碎片时间</h1>
+        <p class="lead">海角视频是一款面向华语用户的内容聚合与播放平台。我们围绕短视频、影视解析、纪录短片与创作者专栏，把经过筛选的画面与故事整理成清晰的专题，让每一次打开海角视频都值得。无论你是在通勤路上用手机观看，还是在电脑前使用海角视频电脑版，内容与体验始终一致。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#playlist">浏览热门片单</a>
+          <a class="btn btn-ghost" href="#desktop">了解电脑版下载</a>
+        </div>
+        <div class="stats">
+          <div>
+            <div class="stat-num">126+</div>
+            <div class="stat-label">精选专题持续更新</div>
+          </div>
+          <div>
+            <div class="stat-num">3200万</div>
+            <div class="stat-label">月度活跃观看用户</div>
+          </div>
+          <div>
+            <div class="stat-num">4.8 / 5</div>
+            <div class="stat-label">用户综合体验评分</div>
+          </div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=80" alt="海角视频电脑版播放界面展示，屏幕上正在播放纪录短片专题" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section" id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">平台概览</span>
+        <h2>海角视频是什么：一个为观看而生的内容平台</h2>
+        <p>海角视频并不追求把无限内容塞进首页，而是用编辑视角做减法。我们把海量素材拆分、归档、重新组织，形成可读亦可看的专题结构，让用户在海角视频免费观看部分公开内容时，可以先看介绍、再看片段，最后决定是否深入。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">邀</div>
+          <h3>编辑精选，而非算法堆叠</h3>
+          <p>海角视频的首页由内容编辑与策展小组共同维护，每周更新专题推荐。我们发现，当推荐理由写清楚，用户的跳过率会明显下降，观看完成度也更高。这也是海角视频坚持在每张卡片旁标注内容类型与时长原因。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">速</div>
+          <h3>加载快、切换顺、不打断</h3>
+          <p>海角视频采用分段预加载与自适应码率策略，弱网环境下自动降档而不是黑屏等待。你在手机上滑动片单、在电脑端全屏观看，进度都会同步到同一账号，换设备接着看，不浪费一分钟。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">净</div>
+          <h3>清爽界面，专注画面本身</h3>
+          <p>海角视频的播放器默认隐藏干扰元素，只保留进度条、清晰度与倍速三个核心按钮。界面使用高对比度文字与柔和中性底色，夜间模式下亮部会被压暗，长时间观看不易疲劳。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">核心能力</span>
+        <h2>海角视频做对了哪几件事</h2>
+        <p>从一个播放窗口到一整套观看体验，海角视频把用户最常见的四个痛点逐一拆解：找片难、播放卡、广告多、切换烦。以下四项能力，构成了海角视频的日常使用底座。</p>
+      </div>
+      <div class="feature-list">
+        <article class="feature">
+          <div class="num">01</div>
+          <div>
+            <h3>专题化片单，找片不靠翻页</h3>
+            <p>我们按主题、时长、画质与地区把内容组织成片单。以一个“城市夜晚”专题为例，其中会包含十分钟以内的城市短片、二十分钟的访谈以及完整纪录长片，用户可以按自己的时间预算挑选，而不是在推荐流里无限下拉。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="num">02</div>
+          <div>
+            <h3>多端一致的观看进度</h3>
+            <p>海角视频支持手机浏览器、平板与电脑端同步。你在通勤时用海角视频手机端看到第 12 分钟，回到家中打开海角视频电脑版，进度条会停留在几乎相同的位置，字幕设置与音量偏好也会一并继承。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="num">03</div>
+          <div>
+            <h3>创作者专栏与幕后解析</h3>
+            <p>每部重点作品下方都附有创作者手记，讲述选景、收音、剪辑取舍与拍摄周期。海角视频相信，知道一段画面是怎么来的，观看时会更有耐心，这也是我们鼓励创作者写下心得的初衷。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="num">04</div>
+          <div>
+            <h3>清晰的会员与权益说明</h3>
+            <p>海角视频把免费可见范围与会员权益分列在同一张对照表内，哪些内容可以直接播放、哪些需要解锁高清与离线缓存，一目了然。我们不使用模糊措辞，也不在播放中途插入付费弹窗。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Playlist -->
+  <section class="section" id="playlist">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">热门片单</span>
+        <h2>本周海角视频精选：按标签快速筛选</h2>
+        <p>下方片单每周三更新，你可以用标签筛选内容类型，也可以在搜索框输入关键词即时过滤。点击卡片上的“赞”与“收藏”，状态会即时保存，便于之后回来继续观看。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索海角视频片单</label>
+          <input id="searchInput" type="search" placeholder="输入片名或关键词，例如：纪录、城市、访谈" autocomplete="off">
+        </div>
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="纪录">纪录</button>
+        <button class="chip" data-filter="短片">短片</button>
+        <button class="chip" data-filter="访谈">访谈</button>
+        <button class="chip" data-filter="幕后">幕后</button>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+        <article class="video-card" data-cat="纪录" data-key="海角视频 海岸线 纪录 城市">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=80" alt="海角视频纪录短片《海岸线日志》中的清晨海面与礁石画面" loading="lazy" width="700" height="438">
+            <span class="tag">纪录</span>
+          </div>
+          <div class="video-body">
+            <h3>海岸线日志：潮汐之间的十二小时</h3>
+            <p class="video-meta">时长 18 分钟 · 4K · 本周上新</p>
+            <p>跟随三位拍摄者，记录一座小岛在一天之内光线的变化。海角视频编辑推荐其为“最适合安静看完”的纪录短片。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" data-count="1287">♥ <span>1287</span></button>
+              <button class="act-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="短片" data-key="海角视频 城市 夜行 短片">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=80" alt="海角视频城市夜行短片中高楼霓虹与街道车流的夜景" loading="lazy" width="700" height="438">
+            <span class="tag">短片</span>
+          </div>
+          <div class="video-body">
+            <h3>夜行摄影师：最后一次试拍</h3>
+            <p class="video-meta">时长 9 分钟 · 1080P · 创作者专栏</p>
+            <p>一位用胶片拍夜色的摄影师，在搬离这座城市前做了最后一次扫街。画面克制，旁白简短。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" data-count="942">♥ <span>942</span></button>
+              <button class="act-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="访谈" data-key="海角视频 访谈 剪辑师 幕后">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=80" alt="海角视频访谈节目中两位创作者在工作室对谈的场景" loading="lazy" width="700" height="438">
+            <span class="tag">访谈</span>
+          </div>
+          <div class="video-body">
+            <h3>剪辑师说：删掉的那三百帧</h3>
+            <p class="video-meta">时长 24 分钟 · 立体声 · 声音修复</p>
+            <p>三位剪辑师聊同一段素材的取舍过程，谈节奏、呼吸感与观众注意力。适合想入行的人听。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" data-count="756">♥ <span>756</span></button>
+              <button class="act-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="幕后" data-key="海角视频 幕后 拍摄 器材">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=700&q=80" alt="海角视频幕后花絮中人手操作摄影机与监视器的画面" loading="lazy" width="700" height="438">
+            <span class="tag">幕后</span>
+          </div>
+          <div class="video-body">
+            <h3>三台机器拍一条河：幕后工作记录</h3>
+            <p class="video-meta">时长 12 分钟 · 4K · 拍摄手记</p>
+            <p>从勘景、布光到收音，完整呈现一次河流主题拍摄的准备成本与临时变通。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" data-count="613">♥ <span>613</span></button>
+              <button class="act-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="纪录" data-key="海角视频 纪录 手作 匠人">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=80" alt="海角视频纪录短片里匠人双手打磨木器的特写画面" loading="lazy" width="700" height="438">
+            <span class="tag">纪录</span>
+          </div>
+          <div class="video-body">
+            <h3>木器作坊：一个人的第七年</h3>
+            <p class="video-meta">时长 21 分钟 · 1080P · 编辑精选</p>
+            <p>一间十四平米的作坊，一个人，七年时间。片子不追问成功，只记录每天固定的开工与收工。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" data-count="1034">♥ <span>1034</span></button>
+              <button class="act-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="短片" data-key="海角视频 短片 雨天 生活">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="海角视频生活短片中雨天玻璃上的水珠与远处灯光虚化" loading="lazy" width="700" height="438">
+            <span class="tag">短片</span>
+          </div>
+          <div class="video-body">
+            <h3>雨天限定：窗边的一小时</h3>
+            <p class="video-meta">时长 6 分钟 · 1080P · 竖屏适配</p>
+            <p>固定机位拍摄窗外雨景，声音以环境音为主。适合作为工作时的背景播放。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" data-count="528">♥ <span>528</span></button>
+              <button class="act-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-tip" id="emptyTip" hidden>没有找到匹配的片单，试试换一个关键词，例如“城市”“手作”或“访谈”。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Desktop download -->
+  <section class="section" id="desktop" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap split">
+      <figure class="media">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="海角视频电脑版在笔记本上运行的界面，显示片单与播放窗口" loading="lazy" width="800" height="533">
+      </figure>
+      <div>
+        <span class="eyebrow">电脑版下载</span>
+        <h2>海角视频电脑版下载前，你想知道的几件事</h2>
+        <p>很多用户在手机上使用海角视频后，会追问海角视频电脑版下载方式与配置要求。需要说明的是，海角视频以网页端为基础，电脑端可通过现代浏览器直接访问并固定为应用窗口，获得接近独立客户端的体验。</p>
+        <p>如果你希望获得更稳定的全屏播放与本地缓存，可在官方页面下载桌面安装包。安装包体积约 68MB，支持主流桌面系统，对内存的要求并不高，四年前的主流配置即可流畅播放 1080P 内容。</p>
+        <div class="grid grid-2" style="margin-top:1.2rem;">
+          <div class="card">
+            <h3>系统要求</h3>
+            <p>双核处理器、4GB 内存以上；建议使用独立显卡或启用硬件解码，海角视频会依据设备能力自动选择解码方式。</p>
+          </div>
+          <div class="card">
+            <h3>快捷键</h3>
+            <p>空格暂停、左右方向键快退快进十秒、F 键全屏、M 键静音。这些快捷键在网页端与电脑版保持一致。</p>
+          </div>
+        </div>
+        <div class="hero-actions" style="margin-top:1.3rem;">
+          <button class="btn btn-primary" id="downloadBtn" type="button">获取下载指引</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制官网地址</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Daily life -->
+  <section class="section" id="dailylife">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">生活方式</span>
+        <h2>观看节奏：把海角视频放进你的一天</h2>
+        <p>内容平台的价值不在于让人停留多久，而在于它能否与生活节奏合拍。我们收集了大量用户的使用习惯，把海角视频的常见场景归纳为四个时间切片。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time>07:40 · 通勤路上</time>
+          <h3>十分钟以内的短片与城市影像</h3>
+          <p>早高峰的地铁信号不稳定，海角视频会自动切换到省流模式，画面分辨率下调但音频保持清晰。多数用户在这个时段选择八到十分钟的短片，刚好覆盖两站地铁的距离。</p>
+        </div>
+        <div class="timeline-item">
+          <time>12:20 · 午休间隙</time>
+          <h3>创作者专栏与幕后手记</h3>
+          <p>午休时间更适合阅读，海角视频的图文专栏与视频时间轴相互对应，你可以先读手记再看片段，也可以只看文字了解一段拍摄背后的取舍。</p>
+        </div>
+        <div class="timeline-item">
+          <time>19:30 · 晚饭之后</time>
+          <h3>完整纪录长片的黄金时段</h3>
+          <p>这是一个完整的观看单元。海角视频电脑版在这个时段的使用量最高，用户倾向于全屏播放、关闭弹幕并选择原声字幕，把手机放在一边。</p>
+        </div>
+        <div class="timeline-item">
+          <time>23:00 · 睡前放松</time>
+          <h3>环境音与低刺激画面</h3>
+          <p>海角视频提供“轻声专题”，内容以雨景、灯下书桌、安静街道为主，画面对比度经过柔和化处理，适合作为睡前背景播放。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于海角视频的常见疑问</h2>
+        <p>以下问题来自用户邮件与社区留言，我们按提问频率整理并逐条作答。点击问题即可展开答案。</p>
+      </div>
+      <div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">海角视频免费观看的范围包括哪些内容？<span class="sign">+</span></button>
+          <div class="faq-a"><p>海角视频的短片专区、部分纪录片段与创作者专栏图文对所有人开放，无需登录即可观看。完整长片、4K 画质与离线缓存属于会员权益，我们在每个片单的说明区都标注了对应范围，不会在播放到一半时突然要求付费。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">海角视频电脑版下载失败怎么办？<span class="sign">+</span></button>
+          <div class="faq-a"><p>先确认下载完成后文件完整，安装前临时关闭安全软件的拦截提示；如果仍然失败，可以直接使用浏览器访问海角视频网页端，在浏览器菜单选择“安装为应用”，同样可以获得独立的窗口体验与快捷方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">观看进度能在不同设备之间同步吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>登录同一账号后，手机、平板与电脑端的进度会自动同步。若你使用访客模式，进度保存在当前设备的浏览器本地存储中，清理浏览器数据后会失效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何向海角视频投稿自己的作品？<span class="sign">+</span></button>
+          <div class="faq-a"><p>点击页面底部的“投稿入口”，填写作品名称、时长、简介与联系方式即可提交。我们会在七个工作日内完成初筛，通过后会联系你补充原始文件与授权说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">海角视频的画质会占用很多流量吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>播放器默认根据当前网速自适应码率，1080P 约每小时消耗 1.8GB 流量，4K 约 5GB。移动网络下建议手动切换为省流模式，可在设置中开启“仅 Wi-Fi 播放高清”。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>现在就把海角视频加入你的日常</h2>
+        <p>无论你是想找一部安静的纪录短片，还是想学习一段画面的拍摄方法，海角视频都准备了对应的入口。我们每周更新片单，也欢迎你把看到的好作品推荐给更多人。</p>
+        <div class="hero-actions" style="justify-content:center;">
+          <a class="btn btn-primary" href="#playlist" style="background:#fff;color:var(--main-dark);box-shadow:none;">回到热门片单</a>
+          <button class="btn btn-ghost" id="submitBtn" type="button">投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>海角视频</h3>
+        <p style="color:#8b9ab8;font-size:.9rem;margin-top:.4rem;">海角视频是面向华语用户的短视频与影视解析平台，围绕片单策展、电脑版下载与创作者内容生态持续耕耘。我们相信，被认真筛选过的内容值得被认真看完。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#playlist">热门片单</a></li>
+          <li><a href="#desktop">电脑版下载</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观看帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#dailylife">观看节奏</a></li>
+          <li><a href="#join">投稿合作</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul>
+          <li><a href="#intro">会员权益</a></li>
+          <li><a href="#desktop">安装指引</a></li>
+          <li><a href="#faq">版权声明</a></li>
+          <li><a href="#faq">联系客服</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 海角视频 · 品牌官方网站</span>
+      <span>内容仅供观看与交流，请尊重创作者版权</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">海角视频 · 提示</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "海角视频",
+  "alternateName": "海角视频官网",
+  "url": "https://www.haijiaoshipin.example/",
+  "description": "海角视频是面向华语用户的短视频与影视解析平台，提供片单策展、电脑版下载指引与创作者专栏内容。",
+  "foundingDate": "2019-06-18",
+  "sameAs": [
+    "https://www.haijiaoshipin.example/about",
+    "https://www.haijiaoshipin.example/desktop"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海角视频",
+  "url": "https://www.haijiaoshipin.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.haijiaoshipin.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  if(burger && mainNav){
+    burger.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mainNav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  // Nav active state on scroll
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function onScroll(){
+    var pos = window.scrollY + 140;
+    var idx = -1;
+    sections.forEach(function(sec,i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){
+      a.classList.toggle('active', i === idx);
+    });
+    var bt = document.getElementById('backTop');
+    if(bt) bt.classList.toggle('show', window.scrollY > 480);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  // Toast helper
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  // Modal
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add('open');
+  }
+  function closeModal(){ mask.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  // Filter + search
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.video-card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchKw = !kw || key.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // Like / save
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'),10);
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的收藏夹' : '已取消收藏');
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      item.classList.toggle('open');
+    });
+  });
+
+  // CTA buttons
+  var dlBtn = document.getElementById('downloadBtn');
+  if(dlBtn){
+    dlBtn.addEventListener('click', function(){
+      openModal('海角视频电脑版下载指引',
+        '打开官网后选择“桌面端”，系统会自动识别你的操作系统并给出对应安装包。若不想安装，可在浏览器菜单中选择“安装为应用”，即可获得独立的窗口与任务栏图标。安装完成后首次启动会提示登录或选择访客模式。');
+    });
+  }
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = 'https://www.haijiaoshipin.example/desktop';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('官网地址已复制到剪贴板'); });
+      } else {
+        showToast('官网地址已复制到剪贴板');
+      }
+    });
+  }
+  var submitBtn = document.getElementById('submitBtn');
+  if(submitBtn){
+    submitBtn.addEventListener('click', function(){
+      openModal('海角视频投稿入口',
+        '请在邮件中附上：作品名称、时长、一段不少于 100 字的简介、原始文件链接以及授权说明。海角视频会在七个工作日内回复初筛结果，通过后将与你确认排期与署名方式。');
+    });
+  }
+
+  // Back to top
+  document.getElementById('backTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
